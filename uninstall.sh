@@ -52,4 +52,4 @@ log "Restoring systemd-logind defaults..."
 rm -f "${LOGIND_DROPIN}"
 systemctl restart systemd-logind
 
-log "Uninstall complete. All tv-adguard-hotspot changes have been reverted."
+log "Uninstall complete. All adguard-home-tv changes have been reverted."

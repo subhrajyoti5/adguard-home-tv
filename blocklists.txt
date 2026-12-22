@@ -1,4 +1,4 @@
-# Lightweight, reputable DNS adblock lists for tv-adguard-hotspot
+# Lightweight, reputable DNS adblock lists for adguard-home-tv
 # One URL per line. Lines starting with # are ignored.
 
 # AdGuard DNS filter (general ads & trackers)
